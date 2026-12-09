@@ -1,3 +1,15 @@
+
+<p align="center">
+  <a href="https://conferencepilot-6tqt.onrender.com/" target="_blank">
+    <img
+      src="https://raw.githubusercontent.com/jayesh77t/ConferencePilot/main/src/assets/images/ConferenceAI-Cover.jpg"
+      alt="ConferencePilot AI - Autonomous Conference Management"
+      width="100%"
+    />
+  </a>
+</p>
+
+
 # ConferencePilot AI
 
 **Corporate Event Intelligence & Autonomous Conference Planner**
