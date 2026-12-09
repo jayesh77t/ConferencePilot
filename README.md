@@ -31,3 +31,25 @@ npm test         # Runs Vitest + Supertest automated suite
 npm run build    # Builds production frontend bundle
 npm run lint     # Runs TypeScript typechecking
 ```
+
+
+## .env
+```bash
+# GROQ_API_KEY: Primary Groq Cloud API key for fast autonomous tool-calling agents.
+GROQ_API_KEY=
+GROQ_BASE_URL=https://api.groq.com/openai/v1
+GROQ_MODEL=openai/gpt-oss-120b
+
+# GEMINI_API_KEY: Fallback AI provider key for Gemini models.
+GEMINI_API_KEY="MY_GEMINI_API_KEY"
+
+# SQLITE_DB_PATH: Persistent SQLite database file path inside workspace.
+SQLITE_DB_PATH=./data/hackathonos.db
+
+# ALLOWED_ORIGINS: Comma-separated trusted origins allowed for cross-origin API requests.
+ALLOWED_ORIGINS=http://localhost:3000
+
+# APP_URL: The URL where this applet is hosted.
+APP_URL="MY_APP_URL"
+
+```
